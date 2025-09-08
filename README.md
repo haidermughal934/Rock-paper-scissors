@@ -33,5 +33,6 @@ Play the game live here: [https://haidermughal934.github.io/Rock-paper-scissors/
 Hi! I’m **Haider Ali Mughal**, an **undergraduate Software Engineer** with a passion for building interactive web applications. I specialize in **front-end development**, working with technologies like **HTML, CSS, JavaScript, and frameworks like React**. I enjoy creating projects that are both fun and functional, and I’m always learning and improving my skills.  
 
 You can connect with me on:  
-- **LinkedIn:** [Your LinkedIn](https://www.linkedin.com/in/haider-ali-mughal-6a495737b/)  
-- **GitHub:** [Your GitHub](https://github.com/haidermughal934)  
+- **LinkedIn:** [My LinkedI](https://www.linkedin.com/in/haider-ali-mughal-6a495737b/)  
+- **GitHub:** [My GitHub](https://github.com/haidermughal934)
+- **WhatsApp:** [Chat with me](https://wa.me/923298633752)
